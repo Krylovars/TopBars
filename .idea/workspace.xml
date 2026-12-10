@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="602a2fc3-6a12-4ca3-945c-44f1b65992d6" name="Changes" comment="Инициализировать проект и добавить базовую логику">
+      <change afterPath="$PROJECT_DIR$/.editorconfig" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/Project.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeStyles/codeStyleConfig.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/php.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/prettier.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/watcherTasks.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.npmrc" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.prettierignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.prettierrc.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/extensions.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/launch.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.vscode/settings.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build/entitlements.mac.plist" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build/icon.icns" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build/icon.ico" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build/icon.png" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/build/installer.nsh" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/config/apps.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/dev-app-update.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electron-builder.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/electron.vite.config.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eslint.config.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/apps.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/preload/index.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/preload/index.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/App.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/App.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/assets/main.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/components/Applications/Applications.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/components/Applications/Applications.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/components/CommandEditor/CommandEditor.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/components/CommandEditor/CommandEditor.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/components/Commands/Commands.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/components/Commands/Commands.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/components/PanelHandle/PanelHandle.scss" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/components/PanelHandle/PanelHandle.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/env.d.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/renderer/src/main.tsx" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.node.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.web.json" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ComposerSettings">
+    <execution>
+      <execution>
+        <execution>
+          <execution>
+            <execution />
+          </execution>
+        </execution>
+      </execution>
+    </execution>
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="React TSX Component" />
+        <option value="TypeScript File" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/Krylovars/TopBars.git",
+    "accountId": "0029c37c-e705-44a3-ac61-f08183e19cd2"
+  }
+}]]></component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="6.701321994026201E-219" />
+      <entry key="S30" value="8.788204289171461E-73" />
+      <entry key="S60" value="3.1794307178674995E-36" />
+      <entry key="M2" value="6.161292360602886E-18" />
+      <entry key="M5" value="6.240625479162455E-7" />
+      <entry key="M10" value="0.0034030190805459616" />
+      <entry key="M15" value="0.06581553425702093" />
+      <entry key="M30" value="1.4562609392753616" />
+      <entry key="H1" value="7.639788980895967" />
+      <entry key="H2" value="18.611065935284522" />
+      <entry key="H4" value="29.830426077112673" />
+      <entry key="D1" value="45.02193000522081" />
+      <entry key="W1" value="48.40839100008218" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0" />
+      <entry key="S60" value="1.0" />
+      <entry key="M2" value="1.0" />
+      <entry key="M5" value="1.0000002288098413" />
+      <entry key="M10" value="1.000707319701556" />
+      <entry key="M15" value="1.0111594656619156" />
+      <entry key="M30" value="1.193964753100153" />
+      <entry key="H1" value="1.857456497044306" />
+      <entry key="H2" value="2.838334225191181" />
+      <entry key="H4" value="3.7064909894018645" />
+      <entry key="D1" value="4.746846055467313" />
+      <entry key="W1" value="4.962787194523155" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="4.496870765430143E-15" />
+      <entry key="MS500" value="0.0013507720986435199" />
+      <entry key="S2" value="0.1917103324591365" />
+      <entry key="S5" value="0.5164855887729642" />
+      <entry key="S10" value="0.7186693180962745" />
+      <entry key="S30" value="0.8957284491521291" />
+      <entry key="S60" value="0.9464293154547407" />
+      <entry key="M2" value="0.9728459875307811" />
+      <entry key="M5" value="0.989049461470972" />
+      <entry key="M10" value="0.9986170249533945" />
+      <entry key="M15" value="1.073278020935318" />
+      <entry key="M30" value="2.6480144146037303" />
+      <entry key="H1" value="9.495334601952914" />
+      <entry key="H2" value="21.447747664331477" />
+      <entry key="H4" value="33.53574512108575" />
+      <entry key="D1" value="49.76850505451644" />
+      <entry key="W1" value="53.37113711380558" />
+    </decayedShown>
+  </component>
+  <component name="PhpWorkspaceProjectConfiguration" interpreter_name="$PROJECT_DIR$/../../php/php.exe" />
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3N6NEZ1t0KEjTe0M7pDcJupaEXz" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+    <option name="showMembers" value="true" />
+    <option name="sortByType" value="true" />
+    <option name="sortKey" value="BY_TYPE" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "git-widget-placeholder": "main",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "prettierjs.PrettierConfiguration.Package": "C:\\git\\TopBar\\node_modules\\prettier",
+    "ts.external.directory.path": "C:\\Program Files\\JetBrains\\PhpStorm 2026.3\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\git\TopBar\src\renderer\src\assets\styles" />
+    </key>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-PS-263.7307.215" />
+        <option value="bundled-php-predefined-a98d8de5180a-ec844a175cc0-com.jetbrains.php.sharedIndexes-PS-263.7307.215" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="602a2fc3-6a12-4ca3-945c-44f1b65992d6" name="Changes" comment="" />
+      <created>1796563449435</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1796563449435</updated>
+      <workItem from="1796563450794" duration="7855000" />
+      <workItem from="1796633049931" duration="1334000" />
+      <workItem from="1796662099560" duration="4648000" />
+      <workItem from="1796920171021" duration="11320000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+    <option name="exactExcludedFiles">
+      <list>
+        <option value="$PROJECT_DIR$/src/main/index.d.ts" />
+      </list>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Инициализировать проект и добавить базовую логику" />
+    <option name="LAST_COMMIT_MESSAGE" value="Инициализировать проект и добавить базовую логику" />
+  </component>
+</project>

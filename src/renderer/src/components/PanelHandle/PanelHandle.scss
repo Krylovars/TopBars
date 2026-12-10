@@ -1,0 +1,27 @@
+.topbars__handle {
+  flex-shrink: 0;
+  width: 120px;
+  height: 12px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.topbars__handle-line {
+  width: 58px;
+  height: 5px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.3);
+  transition:
+    width 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.topbars__handle:hover .topbars__handle-line {
+  width: 84px;
+  background: rgba(255, 255, 255, 0.9);
+}

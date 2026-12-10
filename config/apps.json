@@ -1,0 +1,93 @@
+{
+  "tabs": [
+    {
+      "name": "Приложения",
+      "type": "apps",
+      "icon": "apps",
+      "apps": [
+        {
+          "path": "C:\\Windows\\System32\\notepad.exe",
+          "name": "Блокнот"
+        },
+        {
+          "path": "C:\\Windows\\System32\\calc.exe",
+          "name": "Калькулятор"
+        },
+        {
+          "type": "bat",
+          "name": "Создать папку",
+          "command": "mkdir \"D:\\Program Files\\#2020\\%DATE:~6,8%\\%DATE:~3,2%.%DATE:~0,2%\" & start \"\" \"D:\\Program Files\\#2020\\%DATE:~6,8%\\%DATE:~3,2%.%DATE:~0,2%\""
+        }
+      ]
+    },
+    {
+      "name": "Git",
+      "type": "commands",
+      "icon": "git",
+      "commands": [
+        {
+          "name": "Статус",
+          "command": "git status"
+        },
+        {
+          "name": "Обновить",
+          "command": "git pull"
+        },
+        {
+          "name": "Закоммитить",
+          "command": "git commit -m \"{{message}}\"",
+          "editable": true,
+          "fields": [
+            {
+              "key": "message",
+              "label": "Сообщение коммита",
+              "placeholder": "например: fix header"
+            }
+          ]
+        },
+        {
+          "name": "Создать ветку",
+          "command": "git checkout -b \"{{branch}}\"",
+          "editable": true,
+          "fields": [
+            {
+              "key": "branch",
+              "label": "Имя ветки",
+              "placeholder": "feature/new-ui"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Docker",
+      "type": "commands",
+      "icon": "docker",
+      "commands": [
+        {
+          "name": "Список контейнеров",
+          "command": "docker ps"
+        },
+        {
+          "name": "Остановить всё",
+          "command": "docker stop $(docker ps -q)"
+        }
+      ]
+    },
+    {
+      "name": "Windows",
+      "type": "commands",
+      "icon": "windows",
+      "commands": [
+        {
+          "name": "Список портов",
+          "command": "netstat -ano"
+        },
+        {
+          "name": "Очистить экран",
+          "command": "cls"
+        }
+      ]
+    }
+  ]
+}
