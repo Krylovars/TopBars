@@ -345,7 +345,17 @@ ipcMain.handle('toggle-panel', () => {
   return isPanelExpanded
 })
 
-// Кнопка-крестик: закрывает приложение.
+// Кнопка-крестик: сворачивает панель, не завершая приложение.
+ipcMain.handle('hide-panel', () => {
+  if (!mainWindow || mainWindow.isDestroyed()) return false
+
+  isPanelExpanded = false
+  applyPanelState()
+
+  return false
+})
+
+// Кнопка «Выйти»: завершает приложение.
 ipcMain.handle('quit-app', () => {
   app.quit()
   return true

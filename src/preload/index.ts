@@ -4,7 +4,9 @@ import { electronAPI } from '@electron-toolkit/preload'
 const api = {
   // Открыть или закрыть панель TopBars
   togglePanel: (): Promise<boolean> => ipcRenderer.invoke('toggle-panel'),
-  // Закрыть приложение (кнопка-крестик)
+  // Свернуть панель (кнопка-крестик)
+  hidePanel: (): Promise<boolean> => ipcRenderer.invoke('hide-panel'),
+  // Завершить приложение (кнопка «Выйти»)
   quitApp: (): Promise<boolean> => ipcRenderer.invoke('quit-app'),
   // Вкладки из apps.json (приложения и команды)
   getTabs: () => ipcRenderer.invoke('tabs:list'),

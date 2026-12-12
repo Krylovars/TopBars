@@ -33,6 +33,7 @@ declare global {
 
   interface TopBarsAPI {
     togglePanel: () => Promise<boolean>
+    hidePanel: () => Promise<boolean>
     quitApp: () => Promise<boolean>
     getTabs: () => Promise<TopBarsTab[]>
     launchApp: (id: string) => Promise<boolean>

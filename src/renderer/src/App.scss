@@ -31,16 +31,24 @@
     animation: topbars-in 160ms ease both;
   }
 
+  &__sidebar {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    width: 152px;
+    padding: 12px 10px;
+    background: rgba(12, 13, 18, 0.55);
+    border-right: 1px solid rgba(255, 255, 255, 0.07);
+  }
+
   &__tabs {
     display: flex;
     flex-direction: column;
     gap: 4px;
-    flex-shrink: 0;
-    width: 152px;
-    padding: 12px 10px;
+    flex: 1 1 auto;
+    min-height: 0;
+    width: 100%;
     overflow-y: auto;
-    background: rgba(12, 13, 18, 0.55);
-    border-right: 1px solid rgba(255, 255, 255, 0.07);
     scrollbar-width: thin;
     scrollbar-color: rgba(255, 255, 255, 0.18) transparent;
 
@@ -138,6 +146,51 @@
     background: rgba(255, 255, 255, 0.06);
     color: #c3c7d2;
     cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 1px;
+    }
+  }
+
+  &__quit {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    margin-top: 6px;
+    padding: 9px 12px;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    background: transparent;
+    color: #7f8494;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+    cursor: pointer;
+
+    svg {
+      flex-shrink: 0;
+      opacity: 0.85;
+    }
+
+    span {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    &:hover {
+      background: rgba(255, 107, 107, 0.12);
+      border-color: rgba(255, 107, 107, 0.28);
+      color: #ff8a8a;
+
+      svg {
+        opacity: 1;
+      }
+    }
 
     &:focus-visible {
       outline: 2px solid var(--accent);

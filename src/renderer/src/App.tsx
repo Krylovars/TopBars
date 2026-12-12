@@ -139,6 +139,25 @@ function CloseIcon(): React.JSX.Element {
   )
 }
 
+function PowerIcon(): React.JSX.Element {
+  return (
+    <svg
+      width="16"
+      height="16"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d="M12 3v9" />
+      <path d="M6.4 6.4a8 8 0 1 0 11.2 0" />
+    </svg>
+  )
+}
+
 function App(): React.JSX.Element {
   const [isExpanded, setIsExpanded] = useState(false)
   const [tabs, setTabs] = useState<TopBarsTab[]>([])
@@ -164,7 +183,12 @@ function App(): React.JSX.Element {
     setIsExpanded(expanded)
   }
 
-  async function handleClose(): Promise<void> {
+  async function handleHide(): Promise<void> {
+    const expanded = await window.api.hidePanel()
+    setIsExpanded(expanded)
+  }
+
+  async function handleQuit(): Promise<void> {
     await window.api.quitApp()
   }
 
@@ -188,24 +212,36 @@ function App(): React.JSX.Element {
         <PanelHandle isExpanded={isExpanded} onToggle={handleToggle} />
 
         <div className="topbars__body">
-          <nav className="topbars__tabs" aria-label="Разделы">
-            {tabs.map((tab) => {
-              const isActive = tab.id === activeTab?.id
+          <div className="topbars__sidebar">
+            <nav className="topbars__tabs" aria-label="Разделы">
+              {tabs.map((tab) => {
+                const isActive = tab.id === activeTab?.id
 
-              return (
-                <button
-                  key={tab.id}
-                  className={`topbars__tab ${isActive ? 'topbars__tab--active' : ''}`}
-                  onClick={() => setActiveTabId(tab.id)}
-                  aria-pressed={isActive}
-                  title={tab.name}
-                >
-                  <TabIcon icon={tab.icon} />
-                  <span>{tab.name}</span>
-                </button>
-              )
-            })}
-          </nav>
+                return (
+                  <button
+                    key={tab.id}
+                    className={`topbars__tab ${isActive ? 'topbars__tab--active' : ''}`}
+                    onClick={() => setActiveTabId(tab.id)}
+                    aria-pressed={isActive}
+                    title={tab.name}
+                  >
+                    <TabIcon icon={tab.icon} />
+                    <span>{tab.name}</span>
+                  </button>
+                )
+              })}
+            </nav>
+
+            <button
+              className="topbars__quit"
+              onClick={handleQuit}
+              title="Выйти из приложения"
+              aria-label="Выйти из приложения"
+            >
+              <PowerIcon />
+              <span>Выйти</span>
+            </button>
+          </div>
 
           <div className="topbars__content">
             {activeTab ? (
@@ -226,9 +262,9 @@ function App(): React.JSX.Element {
 
           <button
             className="topbars__close"
-            onClick={handleClose}
-            title="Закрыть приложение"
-            aria-label="Закрыть приложение"
+            onClick={handleHide}
+            title="Скрыть панель"
+            aria-label="Скрыть панель"
           >
             <CloseIcon />
           </button>
