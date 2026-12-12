@@ -7,7 +7,9 @@
 
 **Разработчик:** [krylovars](https://github.com/krylovars)
 
-[Возможности](#features) • [Как пользоваться](#usage) • [Конфигурация](#config) • [Разработка](#development) • [Сборка](#build) • [Автор](#author)
+[⬇️ Скачать для Windows](https://github.com/Krylovars/TopBars/releases/latest)
+
+[Возможности](#features) • [Как пользоваться](#usage) • [Конфигурация](#config) • [Разработка](#development) • [Сборка](#build) • [Релизы](#releases) • [Автор](#author)
 
 </div>
 
@@ -293,6 +295,9 @@ npm run build:win
 dist/TopBars-<version>-setup.exe
 ```
 
+Готовый установщик прикрепляется к GitHub Release — см.
+[Версии и релизы](#releases).
+
 Установщик позволяет:
 
 - выбрать папку установки;
@@ -316,6 +321,53 @@ dist/win-unpacked/TopBars.exe
 ```text
 dist/win-unpacked/config/apps.json
 ```
+
+---
+
+<a id="releases"></a>
+## 🚀 Версии и релизы
+
+Версия хранится в `package.json` (`version`) — это единственный источник истины.
+От неё зависит имя установщика: `TopBars-<version>-setup.exe`.
+
+Придерживаемся [SemVer](https://semver.org/lang/ru/):
+
+| Команда | Когда использовать |
+| --- | --- |
+| `npm version patch` | исправления багов (`1.0.0` → `1.0.1`) |
+| `npm version minor` | новая функциональность (`1.0.1` → `1.1.0`) |
+| `npm version major` | несовместимые изменения (`1.1.0` → `2.0.0`) |
+
+`npm version` меняет `package.json`, создаёт коммит и тег `v<version>`.
+
+### Как выпустить релиз
+
+```bash
+# 1. Поднять версию и отправить тег
+npm version patch
+git push --follow-tags
+
+# 2. Собрать установщик
+npm run build:win
+```
+
+Затем на GitHub:
+
+1. Открыть **Releases → Draft a new release**.
+2. Выбрать тег `v<version>` (создать, если его ещё нет).
+3. Заполнить название и список изменений.
+4. Прикрепить `dist/TopBars-<version>-setup.exe`.
+5. Нажать **Publish release** (не Draft).
+
+Папка `dist/` не попадает в git — установщик распространяется только через
+релизы. Постоянная ссылка на последнюю версию:
+
+```text
+https://github.com/Krylovars/TopBars/releases/latest
+```
+
+Автоматических обновлений нет: чтобы перейти на новую версию, нужно скачать и
+запустить новый установщик. Конфиг `config/apps.json` при обновлении сохраняется.
 
 ---
 
